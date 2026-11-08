@@ -8,7 +8,8 @@ villas:
       - "2 bedrooms · up to 4 guests"
       - "Pool · soaking tub"
     rating: "9.8/10 · Trip.com"
-    image: ""
+    image: "/assets/uploads/sinau-villa.jpg"
+    since: "2024"
     link_label: "View listing"
     link_url: "https://www.trip.com/hotels/ngaglik-hotel-detail-128475278/sinau-villa/"
 
@@ -20,19 +21,21 @@ villas:
       - "2 en-suite bedrooms · 4 guests"
       - "Private pool · full kitchen · self check-in"
     rating: ""
-    image: ""
+    image: "/assets/uploads/seva-villa.jpg"
+    since: "2025"
     link_label: "View listing"
     link_url: "https://www.tiket.com/en-us/homes/indonesia/seva-villa-jogja-812001765865233615"
 
   - name: "Terasawa Boutique Villa"
     tag: "Couples"
-    area: "Jalan Kaliurang KM 9"
+    area: "Sardonoharjo, Ngaglik"
     summary: "One-bedroom, Japanese-inspired retreat overlooking rice fields and Mount Merapi."
     highlights:
       - "1 bedroom · 2 guests"
       - "Private pool · Merapi views"
     rating: "4.9/5 · tiket.com"
-    image: ""
+    image: "/assets/uploads/terasawa-boutique-villa.jpg"
+    since: "2026"
     link_label: "View listing"
     link_url: "https://www.trip.com/hotels/ngaglik-hotel-detail-133808074/terasawa-boutique-villa/"
 
@@ -42,6 +45,7 @@ villas:
     summary: "Homestay in the Rumia portfolio, adding flexible capacity for groups."
     highlights: []
     rating: ""
-    image: ""
+    image: "/assets/uploads/zada-homestay.jpg"
+    since: "2026"
     link_label: ""
     link_url: ""

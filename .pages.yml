@@ -36,6 +36,9 @@ content:
           - name: image
             label: Photo (portrait works best)
             type: image
+          - name: since
+            label: Managed since (year)
+            type: string
           - name: link_label
             label: Link text
             type: string

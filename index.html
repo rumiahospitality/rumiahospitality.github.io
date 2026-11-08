@@ -152,11 +152,13 @@ header nav.wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:s
 .tag{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-ink)}
 .meta{font-size:14px;font-weight:700;color:var(--forest)}
 .card p{margin:0;font-size:16px;line-height:1.6;color:var(--mute)}
+.card p.where{font-size:14px;color:var(--gold-ink);font-weight:700;margin-top:-4px}
 .card ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:5px;font-size:15px}
 .card ul li{display:flex;gap:10px}
 .card ul li::before{content:"";flex:none;width:6px;height:6px;margin-top:9px;border-radius:50%;background:var(--gold)}
 .card-foot{margin-top:auto;padding-top:12px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;color:var(--mute)}
-.card-foot a{font-weight:700;padding:8px 0;text-decoration:none}
+.card-foot{flex-wrap:wrap}
+.card-foot a{font-weight:700;padding:8px 0;text-decoration:none;white-space:nowrap}
 .past{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;padding-top:28px;border-top:1px solid var(--line)}
 .past b{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-ink);margin-right:6px}
 .past span{font-family:var(--serif);font-size:18px;padding:6px 16px;border:1px solid var(--line);border-radius:999px}
@@ -377,13 +379,14 @@ footer{background:var(--forest2);color:#B9B3A6;border-top:1px solid rgba(191,160
         <div class="card-body">
           <div class="card-top"><span class="tag">{{ v.tag }}</span>{% if v.rating != "" %}<span class="meta">{{ v.rating }}</span>{% endif %}</div>
           <h3>{{ v.name }}</h3>
+          <p class="where">{{ v.area }}{% if v.since and v.since != "" %} · Managed since {{ v.since }}{% endif %}</p>
           <p>{{ v.summary }}</p>
           {%- if v.highlights.size > 0 %}
           <ul>
             {%- for h in v.highlights %}<li>{{ h }}</li>{% endfor %}
           </ul>
           {%- endif %}
-          <div class="card-foot"><span>{{ v.area }}</span>{% if v.link_url != "" and v.link_url %}<a href="{{ v.link_url }}" target="_blank" rel="noopener">{{ v.link_label | default: "View listing" }} →</a>{% endif %}</div>
+          {% if v.link_url != "" and v.link_url %}<div class="card-foot"><a href="{{ v.link_url }}" target="_blank" rel="noopener">{{ v.link_label | default: "View listing" }} →</a></div>{% endif %}
         </div>
       </article>
       {%- endfor %}

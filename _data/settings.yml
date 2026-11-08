@@ -7,7 +7,7 @@ contact:
   instagram: "rumia_soria"           # without @
   area: "Ngaglik, Sleman, Yogyakarta"
 
-hero_image: ""                       # optional photo for the large arch at the top
+hero_image: "/assets/uploads/sinau-villa.jpg"   # photo for the large arch at the top
 contact_image: ""                    # optional photo for the arch in the contact section
 
 stats:
