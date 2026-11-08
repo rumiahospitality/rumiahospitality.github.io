@@ -159,9 +159,17 @@ header nav.wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:s
 .card-foot{margin-top:auto;padding-top:12px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;color:var(--mute)}
 .card-foot{flex-wrap:wrap}
 .card-foot a{font-weight:700;padding:8px 0;text-decoration:none;white-space:nowrap}
-.past{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;padding-top:28px;border-top:1px solid var(--line)}
-.past b{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-ink);margin-right:6px}
-.past span{font-family:var(--serif);font-size:18px;padding:6px 16px;border:1px solid var(--line);border-radius:999px}
+.past{display:flex;flex-direction:column;gap:28px;padding-top:44px;border-top:1px solid var(--line)}
+.past-head{display:flex;flex-direction:column;gap:10px;max-width:44rem}
+.past-head h3{font-size:30px}
+.past-head p.muted{margin:0;font-size:16px;line-height:1.6}
+.past-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.past-card{display:flex;gap:18px;align-items:stretch;background:rgba(255,255,255,.55);border:1px solid var(--line);border-radius:20px;padding:16px}
+.past-img{flex:0 0 120px;min-height:150px;border-radius:999px 999px 10px 10px;background:var(--sand) center/cover no-repeat}
+.past-body{display:flex;flex-direction:column;gap:6px;min-width:0}
+.past-body h4{margin:0;font-family:var(--serif);font-weight:400;font-size:21px;line-height:1.15}
+.past-body p{margin:0;font-size:15px;line-height:1.55;color:var(--mute)}
+.past-body p.where{font-size:13px;font-weight:700;color:var(--gold-ink)}
 
 /* why */
 .why{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
@@ -392,7 +400,26 @@ footer{background:var(--forest2);color:#B9B3A6;border-top:1px solid rgba(191,160
       {%- endfor %}
     </div>
     {%- if site.data.past_projects.projects.size > 0 %}
-    <div class="past"><b>Earlier projects</b>{% for p in site.data.past_projects.projects %}<span>{{ p.name }}</span>{% endfor %}</div>
+    <div class="past">
+      <div class="past-head">
+        <p class="kicker">Earlier projects</p>
+        <h3>Beyond day-to-day management</h3>
+        <p class="muted">Villas where Rumia stepped in earlier or deeper: shaping the design and concept, preparing for opening, or fixing operations mid-way.</p>
+      </div>
+      <div class="past-grid">
+        {%- for p in site.data.past_projects.projects %}
+        <article class="past-card">
+          <div class="past-img"{% if p.image and p.image != "" %} style="background-image:url('{{ p.image }}')"{% endif %} role="img" aria-label="{{ p.name }}"></div>
+          <div class="past-body">
+            <span class="tag">{{ p.role }}</span>
+            <h4>{{ p.name }}</h4>
+            <p class="where">{{ p.years }}</p>
+            <p>{{ p.summary }}</p>
+          </div>
+        </article>
+        {%- endfor %}
+      </div>
+    </div>
     {%- endif %}
   </div>
 </section>

@@ -57,8 +57,20 @@ content:
         list: true
         fields:
           - name: name
-            label: Project name
+            label: Villa name
             type: string
+          - name: years
+            label: Years (e.g. 2023–2025)
+            type: string
+          - name: role
+            label: Rumia's role (short label)
+            type: string
+          - name: summary
+            label: What Rumia did (1–2 sentences)
+            type: text
+          - name: image
+            label: Photo
+            type: image
 
   - name: settings
     label: Settings (contact, numbers, main photos)

@@ -1,5 +1,20 @@
-# Earlier villa projects. Edit in Pages CMS under "Past projects".
+# Earlier projects: villas Rumia helped shape beyond day-to-day management.
+# Edit in Pages CMS under "Earlier projects".
 projects:
   - name: "Harva Villa"
-  - name: "Putih Kaca"
-  - name: "Kama"
+    years: "2023–2025"
+    role: "Design to operation"
+    summary: "Advised on the building design, then set up every system and SOP and ran operations until the owner's investment had paid back."
+    image: "/assets/uploads/harva-villa.jpg"
+
+  - name: "Kama Villa"
+    years: "2025"
+    role: "Concept & pre-opening"
+    summary: "Shaped the villa concept, supported the build, and fitted out bedding and guest amenities ready for opening."
+    image: "/assets/uploads/kama-villa.jpg"
+
+  - name: "Putih Kaca Villa"
+    years: "2025"
+    role: "Operations upgrade"
+    summary: "Joined an already-operating villa to tighten SOPs and set up the PMS, booking calendar, reservations, content, marketing and reporting."
+    image: "/assets/uploads/putih-kaca-villa.jpg"
