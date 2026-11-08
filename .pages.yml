@@ -1,0 +1,103 @@
+media:
+  input: assets/uploads
+  output: /assets/uploads
+
+content:
+  - name: portfolio
+    label: Portfolio (villas we run)
+    type: file
+    path: _data/portfolio.yml
+    fields:
+      - name: villas
+        label: Villas
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: Villa name
+            type: string
+            required: true
+          - name: tag
+            label: Best for (short label, e.g. Couples)
+            type: string
+          - name: area
+            label: Area
+            type: string
+          - name: summary
+            label: Short description (1–2 sentences)
+            type: text
+          - name: highlights
+            label: Highlights (one per line)
+            type: string
+            list: true
+          - name: rating
+            label: Guest rating (e.g. 9.8/10 · Trip.com), leave empty to hide
+            type: string
+          - name: image
+            label: Photo (portrait works best)
+            type: image
+          - name: link_label
+            label: Link text
+            type: string
+          - name: link_url
+            label: Booking link (OTA or Instagram), leave empty to hide
+            type: string
+
+  - name: past_projects
+    label: Earlier projects
+    type: file
+    path: _data/past_projects.yml
+    fields:
+      - name: projects
+        label: Projects
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: Project name
+            type: string
+
+  - name: settings
+    label: Settings (contact, numbers, main photos)
+    type: file
+    path: _data/settings.yml
+    fields:
+      - name: contact
+        label: Contact
+        type: object
+        fields:
+          - name: whatsapp
+            label: WhatsApp number (digits only, start with 62)
+            type: string
+          - name: whatsapp_display
+            label: WhatsApp number as shown on the site
+            type: string
+          - name: person
+            label: Contact person
+            type: string
+          - name: email
+            label: Email (leave empty to hide)
+            type: string
+          - name: instagram
+            label: Instagram username (without @)
+            type: string
+          - name: area
+            label: Area shown in contact section
+            type: string
+      - name: hero_image
+        label: Main photo at the top
+        type: image
+      - name: contact_image
+        label: Photo near the contact section (not used yet)
+        type: image
+      - name: stats
+        label: Numbers strip under the top section
+        type: object
+        list: true
+        fields:
+          - name: value
+            label: Number
+            type: string
+          - name: label
+            label: Description
+            type: string

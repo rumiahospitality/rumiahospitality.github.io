@@ -1,0 +1,47 @@
+# Villas currently managed by Rumia. Edit in Pages CMS under "Portfolio".
+villas:
+  - name: "Sinau Villa"
+    tag: "Small families"
+    area: "Sariharjo, Ngaglik"
+    summary: "Two-bedroom pool villa a short drive from Jogja City Mall, with a joglo restaurant at the gate."
+    highlights:
+      - "2 bedrooms · up to 4 guests"
+      - "Pool · soaking tub"
+    rating: "9.8/10 · Trip.com"
+    image: ""
+    link_label: "View listing"
+    link_url: "https://www.trip.com/hotels/ngaglik-hotel-detail-128475278/sinau-villa/"
+
+  - name: "Seva Villa"
+    tag: "Friends & family"
+    area: "Palagan, Ngaglik"
+    summary: "Modern 123 m² villa where the living room opens straight onto a private pool. Built for longer stays."
+    highlights:
+      - "2 en-suite bedrooms · 4 guests"
+      - "Private pool · full kitchen · self check-in"
+    rating: ""
+    image: ""
+    link_label: "View listing"
+    link_url: "https://www.tiket.com/en-us/homes/indonesia/seva-villa-jogja-812001765865233615"
+
+  - name: "Terasawa Boutique Villa"
+    tag: "Couples"
+    area: "Jalan Kaliurang KM 9"
+    summary: "One-bedroom, Japanese-inspired retreat overlooking rice fields and Mount Merapi."
+    highlights:
+      - "1 bedroom · 2 guests"
+      - "Private pool · Merapi views"
+    rating: "4.9/5 · tiket.com"
+    image: ""
+    link_label: "View listing"
+    link_url: "https://www.trip.com/hotels/ngaglik-hotel-detail-133808074/terasawa-boutique-villa/"
+
+  - name: "Zada Homestay"
+    tag: "Groups"
+    area: "North Yogyakarta"
+    summary: "Homestay in the Rumia portfolio, adding flexible capacity for groups."
+    highlights: []
+    rating: ""
+    image: ""
+    link_label: ""
+    link_url: ""

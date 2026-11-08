@@ -1,0 +1,21 @@
+# General settings. Edit in Pages CMS under "Settings".
+contact:
+  whatsapp: "6287838391277"          # digits only, country code first, no + or spaces
+  whatsapp_display: "+62 878-3839-1277"
+  person: "Bayu Amodias"
+  email: ""                          # leave empty to hide
+  instagram: "rumia_soria"           # without @
+  area: "Ngaglik, Sleman, Yogyakarta"
+
+hero_image: ""                       # optional photo for the large arch at the top
+contact_image: ""                    # optional photo for the arch in the contact section
+
+stats:
+  - value: "4"
+    label: "villas under management today"
+  - value: "7"
+    label: "villa projects handled to date"
+  - value: "9.8/10"
+    label: "Sinau Villa guest rating, Trip.com"
+  - value: "4.9/5"
+    label: "Terasawa guest rating, tiket.com"
