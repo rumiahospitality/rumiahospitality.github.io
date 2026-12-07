@@ -1,10 +1,10 @@
 # General settings. Edit in Pages CMS under "Settings".
 contact:
-  whatsapp: "6287838391277"          # digits only, country code first, no + or spaces
-  whatsapp_display: "+62 878-3839-1277"
-  person: "Bayu Amodias"
+  whatsapp: "628170033486"          # digits only, country code first, no + or spaces
+  whatsapp_display: "+62 817-0033-486"
+  person: "Rumia team"
   email: ""                          # leave empty to hide
-  instagram: "rumia_soria"           # without @
+  instagram: "rumiavilla.management"           # without @
   area: "Ngaglik, Sleman, Yogyakarta"
 
 hero_image: "/assets/uploads/sinau-villa.jpg"   # photo for the large arch at the top
